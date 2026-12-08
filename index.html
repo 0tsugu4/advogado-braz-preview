@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Rafael Moura Advocacia | Orientação jurídica clara e próxima</title>
+<meta name="description" content="Escritório de advocacia com atendimento próximo em Direito de Família, Trabalhista, Previdenciário, Consumidor, Contratos e Imobiliário. Fale pelo WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Rafael Moura Advocacia">
+<meta property="og:description" content="Orientação jurídica clara, com atendimento próximo do primeiro contato ao fim do caso.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Ao publicar, descomentar com a URL final:
+<link rel="canonical" href="https://DOMINIO/">
+<meta property="og:url" content="https://DOMINIO/">
+<meta property="og:image" content="https://DOMINIO/imagens/og.jpg">
+-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23132238'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-weight='700' font-size='32' fill='%23C9A86A' text-anchor='middle'%3ERM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap"></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LegalService","name":"Rafael Moura Advocacia","areaServed":"BR"}
+</script>
+<style>
+:root{
+  --marinho:#132238;        /* azul-marinho profundo */
+  --marinho-2:#1C3150;
+  --marinho-3:#2A4468;
+  --dourado:#C9A86A;        /* dourado discreto, só detalhes e CTA */
+  --dourado-escuro:#A8884C;
+  --fundo:#F7F5F1;          /* papel claro */
+  --branco:#FFFFFF;
+  --texto:#1A1F29;
+  --texto-2:#4D5666;
+  --texto-claro:#D5DCE6;
+  --borda:#E2DED6;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --serif:'EB Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Lato',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .5em;letter-spacing:-.005em}
+h1{font-size:clamp(2.2rem,5.4vw,3.75rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+h3{font-size:1.4rem;font-weight:500}
+p{margin:0 0 1em}
+.container{max-width:1120px;margin:0 auto;padding:0 20px}
+.secao{padding:56px 0}
+@media(min-width:768px){.secao{padding:96px 0}}
+.rotulo{display:inline-flex;align-items:center;gap:12px;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado-escuro);margin-bottom:1rem}
+.rotulo::before{content:"";width:28px;height:1px;background:currentColor}
+.intro{max-width:620px;color:var(--texto-2)}
+:focus-visible{outline:3px solid var(--dourado);outline-offset:3px;border-radius:2px}
+
+/* Aviso da prévia */
+.aviso{margin:0;background:var(--dourado);color:var(--marinho);font-size:.85rem;text-align:center;padding:8px 16px;font-weight:700}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:.8rem 1.5rem;border-radius:2px;font-family:var(--sans);font-weight:700;font-size:.95rem;letter-spacing:.04em;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background-color .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-cta{background:var(--dourado);color:var(--marinho)}
+.btn-cta:hover{background:#D6B97F;transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(201,168,106,.8)}
+.btn-linha{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-linha:hover{border-color:var(--dourado);color:var(--dourado);transform:translateY(-2px)}
+.btn-escuro{background:var(--marinho);color:#fff}
+.btn-escuro:hover{background:var(--marinho-2);transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(19,34,56,.7)}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(19,34,56,.96);backdrop-filter:blur(8px);transition:box-shadow .3s}
+.topo.rolou{box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.topo .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.marca{display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#fff}
+.marca-selo{width:40px;height:40px;border:1px solid var(--dourado);display:grid;place-items:center;font-family:var(--serif);font-size:1.05rem;color:var(--dourado);flex:none}
+.marca-nome{display:flex;flex-direction:column;line-height:1.1}
+.marca-nome strong{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.marca-nome span{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--texto-claro)}
+.menu{display:none;gap:2px}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:var(--texto-claro);text-decoration:none;font-size:.95rem;transition:color .2s}
+.menu a:hover{color:var(--dourado)}
+.topo .btn{min-height:44px;padding:.5rem 1rem;font-size:.85rem}
+.topo .btn .so-desk{display:none}
+@media(min-width:960px){.menu{display:flex}.topo .btn .so-desk{display:inline}}
+
+/* Hero */
+.hero{position:relative;background:var(--marinho);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 85% 20%,rgba(201,168,106,.14),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(42,68,104,.8),transparent 60%);pointer-events:none}
+.hero-linhas{position:absolute;right:-40px;top:50%;width:540px;height:540px;transform:translateY(-50%);opacity:.32;pointer-events:none}
+.hero-linhas .tracejado{stroke-dasharray:3 5;opacity:.6}
+@media(max-width:959px){.hero-linhas{width:360px;height:360px;top:auto;bottom:-40px;transform:none;right:-80px}}
+.hero .container{position:relative;display:grid;gap:48px;padding-top:64px;padding-bottom:72px}
+@media(min-width:960px){.hero-foto{max-width:420px}.hero .container{grid-template-columns:1.15fr .85fr;align-items:center;padding-top:96px;padding-bottom:112px}}
+.hero .rotulo{color:var(--dourado)}
+.hero h1 em{font-style:italic;color:var(--dourado);font-weight:500}
+.hero-apoio{font-size:1.15rem;color:var(--texto-claro);max-width:540px;margin-bottom:2rem}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:12px}
+.hero-confianca{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12);font-size:.9rem;color:var(--texto-claro)}
+.hero-confianca span{display:inline-flex;align-items:center;gap:8px}
+.hero-confianca svg{width:18px;height:18px;color:var(--dourado)}
+.foto{position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,var(--marinho-3),var(--marinho-2) 55%,#0E1A2C);border:1px solid rgba(201,168,106,.35);display:flex;align-items:flex-end;padding:20px}
+.foto::before{content:attr(data-monograma);position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:clamp(5rem,12vw,8rem);color:rgba(201,168,106,.16);letter-spacing:.04em}
+.foto::after{content:"";position:absolute;inset:14px;border:1px solid rgba(201,168,106,.25);pointer-events:none}
+.foto-marca{font-size:.8rem;color:#E8DCC2;background:rgba(14,26,44,.75);padding:6px 10px;position:relative;z-index:1}
+.hero-foto .foto{align-items:flex-start}
+.hero-foto{max-width:340px;width:100%;justify-self:center}
+.hero-cartao{position:relative;margin:-56px 0 0 auto;width:78%;background:var(--branco);color:var(--texto);padding:18px 20px;box-shadow:0 24px 40px -24px rgba(0,0,0,.6);z-index:2}
+.hero-cartao strong{display:block;font-family:var(--serif);font-size:1.2rem}
+.hero-cartao span{font-size:.9rem;color:var(--texto-2)}
+
+/* Linhas-guia verticais emoldurando o conteúdo */
+@media(min-width:1180px){.guias{position:relative}.guias::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:1160px;transform:translateX(-50%);border-left:1px solid var(--borda);border-right:1px solid var(--borda);pointer-events:none}}
+
+/* Áreas */
+.areas-grade{display:grid;gap:1px;background:var(--borda);border:1px solid var(--borda);margin-top:2.5rem}
+@media(min-width:640px){.areas-grade{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.areas-grade{grid-template-columns:repeat(3,1fr)}}
+.area{background:var(--branco);padding:32px 28px;transition:background-color .25s,transform .25s var(--ease)}
+.area:hover{background:#FBFAF7}
+.area-icone{width:44px;height:44px;color:var(--dourado-escuro);margin-bottom:18px;transition:transform .3s var(--ease)}
+.area:hover .area-icone{transform:translateY(-3px)}
+.area p{color:var(--texto-2);margin:0;font-size:1rem}
+.area ul{margin:.9rem 0 0;padding:0;list-style:none;font-size:.92rem;color:var(--texto-2)}
+.area li{padding-left:16px;position:relative;margin-top:.3rem}
+.area li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:1px;background:var(--dourado-escuro)}
+
+/* Como funciona */
+.passos{background:var(--branco);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
+.passos-lista{display:grid;gap:32px;margin:2.5rem 0 0;padding:0;list-style:none;counter-reset:passo}
+@media(min-width:768px){.passos-lista{grid-template-columns:repeat(4,1fr);gap:28px}}
+.passo{counter-increment:passo;position:relative;padding-top:20px;border-top:1px solid var(--borda)}
+.passo::before{content:counter(passo,decimal-leading-zero);display:block;font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--dourado-escuro);margin-bottom:.75rem}
+.passo p{color:var(--texto-2);font-size:1rem;margin:0}
+.passo h3{font-size:1.25rem}
+
+/* Sobre */
+.sobre .container{display:grid;gap:48px}
+@media(min-width:900px){.sobre .container{grid-template-columns:.8fr 1.2fr;align-items:center;gap:72px}}
+.sobre .foto{max-width:420px;width:100%}
+.sobre-texto p{color:var(--texto-2)}
+.sobre-citacao{font-family:var(--serif);font-size:1.45rem;line-height:1.35;color:var(--marinho);border-left:2px solid var(--dourado);padding-left:20px;margin:1.75rem 0}
+.sobre-dados{display:grid;gap:12px;margin:1.5rem 0 0;padding:0;list-style:none}
+@media(min-width:560px){.sobre-dados{grid-template-columns:1fr 1fr}}
+.sobre-dados li{display:flex;gap:10px;align-items:flex-start;font-size:.98rem}
+.sobre-dados svg{width:20px;height:20px;color:var(--dourado-escuro);flex:none;margin-top:3px}
+
+/* Dúvidas */
+.duvidas{background:var(--branco);border-top:1px solid var(--borda)}
+.duvidas .container{max-width:860px}
+.faq{margin-top:2rem;border-top:1px solid var(--borda)}
+.faq details{border-bottom:1px solid var(--borda)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 0;cursor:pointer;list-style:none;font-family:var(--serif);font-size:1.25rem;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:12px;height:12px;border-right:1.5px solid var(--dourado-escuro);border-bottom:1.5px solid var(--dourado-escuro);transform:rotate(45deg);transition:transform .3s var(--ease);flex:none;margin-right:6px}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{color:var(--texto-2);padding-bottom:20px;margin:0;max-width:720px}
+
+/* Chamada final */
+.final{background:var(--marinho);color:#fff;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 100% 0%,rgba(201,168,106,.16),transparent 60%);pointer-events:none}
+.final .container{position:relative;display:grid;gap:40px}
+@media(min-width:900px){.final .container{grid-template-columns:1.2fr .8fr;align-items:center}}
+.final h2 em{font-style:italic;color:var(--dourado);font-weight:500}
+.final p{color:var(--texto-claro);max-width:540px}
+.contato-lista{display:grid;gap:18px;margin:0;padding:24px;list-style:none;border:1px solid rgba(201,168,106,.3)}
+.contato-lista li{display:flex;gap:12px;font-size:.98rem;color:var(--texto-claro)}
+.contato-lista strong{display:block;color:#fff;font-weight:700}
+.contato-lista svg{width:22px;height:22px;color:var(--dourado);flex:none;margin-top:2px}
+
+/* Rodapé */
+.rodape{background:#0D1828;color:#AEB8C6;font-size:.9rem;padding:40px 0 16px}
+.rodape .container{display:grid;gap:20px}
+@media(min-width:768px){.rodape .container{grid-template-columns:1fr auto;align-items:start}}
+.rodape strong{color:#fff;font-family:var(--serif);font-size:1.15rem;font-weight:600}
+.rodape p{margin:.25rem 0}
+.rodape-links{display:flex;flex-wrap:wrap;gap:0 8px}
+.rodape-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;color:#C4CDD9}
+.rodape-links a:hover{color:var(--dourado)}
+.rodape-base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;font-size:.8rem}
+.assinatura a{display:inline-flex;align-items:center;min-height:44px;font-size:.72rem;color:#8E9AAB;text-decoration:none}
+.assinatura a:hover{color:#C4CDD9}
+
+/* Placeholder */
+.ph{background:#FFF3C4;color:#5A4500;padding:0 4px;font-weight:700;font-size:.85em}
+
+/* WhatsApp flutuante */
+.flutuante{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1F8A4C;color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(0,0,0,.5);transition:transform .25s var(--ease),opacity .3s}
+.flutuante svg{width:30px;height:30px}
+.flutuante:hover{transform:translateY(-3px)}
+html.js .flutuante{opacity:0;transform:translateY(12px);pointer-events:none}
+html.js .flutuante.mostrar{opacity:1;transform:none;pointer-events:auto}
+
+/* Animações (só transform e opacity) */
+html.js .revelar{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+html.js .revelar.visivel{opacity:1;transform:none}
+html.js .entrar{opacity:0;transform:translateY(16px);animation:entrar .8s var(--ease) forwards;animation-delay:var(--d,0ms)}
+@keyframes entrar{to{opacity:1;transform:none}}
+.hero-linhas rect:not(.tracejado),.hero-linhas path{stroke-dasharray:720;stroke-dashoffset:720;animation:tracar 2.8s var(--ease) forwards}
+.hero-linhas :nth-child(2){animation-delay:.2s}.hero-linhas :nth-child(5){animation-delay:.45s}.hero-linhas :nth-child(6){animation-delay:.7s}.hero-linhas :nth-child(7){animation-delay:.95s}.hero-linhas :nth-child(8){animation-delay:1.2s}.hero-linhas :nth-child(9){animation-delay:1.45s}
+@keyframes tracar{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revelar,html.js .entrar{opacity:1;transform:none}
+  .hero-linhas rect,.hero-linhas path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<p class="aviso">Prévia com escritório fictício: aqui entram o seu texto, as suas fotos e os dados do seu escritório.</p>
+
+<header class="topo" id="topo">
+  <div class="container">
+    <a class="marca" href="#inicio" aria-label="Rafael Moura Advocacia, voltar ao início">
+      <span class="marca-selo" aria-hidden="true">RM</span>
+      <span class="marca-nome"><strong>Rafael Moura</strong><span>Advocacia</span></span>
+    </a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-cta js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20escrit%C3%B3rio." target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg>
+      <span>Falar<span class="so-desk"> no WhatsApp</span></span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- Início -->
+  <section class="hero" id="inicio">
+    <svg class="hero-linhas" viewBox="0 0 540 540" fill="none" stroke="#C9A86A" stroke-width="1" aria-hidden="true">
+      <rect class="tracejado" x="2" y="2" width="176" height="176"/><rect x="182" y="2" width="176" height="176"/><rect class="tracejado" x="362" y="2" width="176" height="176"/>
+      <rect class="tracejado" x="2" y="182" width="176" height="176"/><rect x="182" y="182" width="176" height="176"/><path d="M362 182a176 176 0 0 1 176 176H362z"/>
+      <path d="M2 362a176 176 0 0 0 176 176V362z"/><path d="M182 538a176 176 0 0 1 176-176v176z"/><rect x="362" y="362" width="176" height="176"/>
+    </svg>
+    <div class="container">
+      <div>
+        <p class="rotulo entrar" style="--d:0ms">Advocacia · Atendimento personalizado</p>
+        <h1 class="entrar" style="--d:90ms">Orientação jurídica <em>clara</em>, do primeiro contato ao fim do caso.</h1>
+        <p class="hero-apoio entrar" style="--d:180ms">Explico cada etapa em linguagem simples e acompanho o seu caso de perto, para você decidir com segurança e saber sempre em que pé as coisas estão.</p>
+        <div class="hero-acoes entrar" style="--d:270ms">
+          <a class="btn btn-cta js-whats" href="https://wa.me/?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg>
+            Agendar atendimento
+          </a>
+          <a class="btn btn-linha" href="#areas">Ver áreas de atuação</a>
+        </div>
+        <div class="hero-confianca entrar" style="--d:360ms">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>OAB/<span class="ph">UF 000.000</span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Resposta no mesmo dia útil</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>Presencial e online</span>
+        </div>
+      </div>
+      <div class="hero-foto entrar" style="--d:200ms">
+        <div data-monograma="RM" class="foto" role="img" aria-label="Espaço reservado para a foto do advogado">
+          <span class="foto-marca">[Foto do advogado aqui]</span>
+        </div>
+        <div class="hero-cartao">
+          <strong>Dr. Rafael Moura</strong>
+          <span>Advogado · OAB/<span class="ph">UF 000.000</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Áreas de atuação -->
+  <section class="secao guias" id="areas">
+    <div class="container">
+      <p class="rotulo revelar">Áreas de atuação</p>
+      <h2 class="revelar" style="--d:80ms">Em que posso ajudar você</h2>
+      <p class="intro revelar" style="--d:160ms">Cada caso é analisado com atenção, a partir da sua história e dos seus documentos. Veja as áreas em que o escritório atua.</p>
+      <div class="areas-grade">
+        <article class="area revelar" style="--d:0ms">
+          <svg class="area-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>
+          <h3>Família e Sucessões</h3>
+          <p>Decisões delicadas conduzidas com cuidado e discrição.</p>
+          <ul><li>Divórcio e partilha</li><li>Guarda e pensão alimentícia</li><li>Inventário e testamento</li></ul>
+        </article>
+        <article class="area revelar" style="--d:80ms">
+          <svg class="area-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>
+          <h3>Trabalhista</h3>
+          <p>Orientação sobre os seus direitos na relação de trabalho.</p>
+          <ul><li>Verbas rescisórias</li><li>Horas extras e adicionais</li><li>Acordos e reclamações</li></ul>
+        </article>
+        <article class="area revelar" style="--d:160ms">
+          <svg class="area-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <h3>Previdenciário</h3>
+          <p>Ajuda para entender e pedir o benefício certo no INSS.</p>
+          <ul><li>Aposentadorias</li><li>Auxílio por incapacidade</li><li>Revisão de benefícios</li></ul>
+        </article>
+        <article class="area revelar" style="--d:0ms">
+          <svg class="area-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-2 8H8L6 3H3"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>
+          <h3>Direito do Consumidor</h3>
+          <p>Quando a compra, o serviço ou a cobrança não saem como deveriam.</p>
+          <ul><li>Cobranças indevidas</li><li>Negativação do nome</li><li>Problemas com bancos e planos</li></ul>
+        </article>
+        <article class="area revelar" style="--d:80ms">
+          <svg class="area-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+          <h3>Contratos e Cível</h3>
+          <p>Prevenção de problemas antes de assinar e defesa quando eles surgem.</p>
+          <ul><li>Elaboração e revisão de contratos</li><li>Cobranças e indenizações</li><li>Notificações extrajudiciais</li></ul>
+        </article>
+        <article class="area revelar" style="--d:160ms">
+          <svg class="area-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/><path d="M2 21h20"/></svg>
+          <h3>Imobiliário</h3>
+          <p>Segurança na compra, venda e locação de imóveis.</p>
+          <ul><li>Análise de documentação</li><li>Contratos de compra e locação</li><li>Regularização e usucapião</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="secao passos guias" id="como-funciona">
+    <div class="container">
+      <p class="rotulo revelar">Como funciona</p>
+      <h2 class="revelar" style="--d:80ms">Do primeiro contato à solução</h2>
+      <p class="intro revelar" style="--d:160ms">Um caminho simples, sem juridiquês, para você saber sempre o próximo passo.</p>
+      <ol class="passos-lista">
+        <li class="passo revelar" style="--d:0ms"><h3>Você conta o caso</h3><p>Mande uma mensagem pelo WhatsApp com um resumo da situação.</p></li>
+        <li class="passo revelar" style="--d:90ms"><h3>Atendimento</h3><p>Marcamos uma conversa, presencial ou online, para entender os detalhes.</p></li>
+        <li class="passo revelar" style="--d:180ms"><h3>Análise e caminho</h3><p>Você recebe uma explicação clara das opções e do que cada uma envolve.</p></li>
+        <li class="passo revelar" style="--d:270ms"><h3>Acompanhamento</h3><p>Seguimos juntos até o fim, com atualizações sobre cada andamento.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="secao sobre guias" id="sobre">
+    <div class="container">
+      <div data-monograma="RM" class="foto revelar" role="img" aria-label="Espaço reservado para a foto do escritório ou do advogado">
+        <span class="foto-marca">[Foto do escritório aqui]</span>
+      </div>
+      <div class="sobre-texto">
+        <p class="rotulo revelar">Sobre</p>
+        <h2 class="revelar" style="--d:80ms">Dr. Rafael Moura</h2>
+        <p class="revelar" style="--d:160ms">Advogado inscrito na OAB/<span class="ph">UF 000.000</span>, formado pela <span class="ph">[Universidade]</span>. Acredito que o cliente precisa entender o próprio caso: por isso cada orientação é dada com calma, por escrito quando necessário, e sem promessas que não dependem de nós.</p>
+        <p class="sobre-citacao revelar" style="--d:220ms">“Atendimento próximo, linguagem clara e compromisso com cada etapa do caso.”</p>
+        <ul class="sobre-dados revelar" style="--d:280ms">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Formação e especializações: <span class="ph">[preencher]</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Atendimento em <span class="ph">[cidade/UF]</span> e online para todo o Brasil</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dúvidas -->
+  <section class="secao duvidas guias" id="duvidas">
+    <div class="container">
+      <p class="rotulo revelar">Dúvidas frequentes</p>
+      <h2 class="revelar" style="--d:80ms">Antes de falar com o escritório</h2>
+      <div class="faq revelar" style="--d:160ms">
+        <details><summary>Como faço para marcar um atendimento?</summary><p>É só chamar no WhatsApp pelo botão desta página. Você conta brevemente o que aconteceu e combinamos o melhor dia e horário.</p></details>
+        <details><summary>O atendimento pode ser online?</summary><p>Sim. Atendemos por videochamada, e os documentos podem ser enviados em formato digital. Também há atendimento presencial no escritório.</p></details>
+        <details><summary>Quais documentos devo separar?</summary><p>Depende do caso. Em geral, documento com foto, comprovante de residência e tudo o que estiver ligado à situação (contratos, mensagens, recibos). No primeiro contato indicamos o que é necessário.</p></details>
+        <details><summary>Como são definidos os honorários?</summary><p>Os honorários são combinados de forma transparente, depois de entender o caso, seguindo a tabela de referência da OAB e sempre por escrito.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chamada final -->
+  <section class="secao final" id="contato">
+    <div class="container">
+      <div>
+        <p class="rotulo revelar" style="color:var(--dourado)">Contato</p>
+        <h2 class="revelar" style="--d:80ms">Converse com o escritório <em>sem compromisso</em>.</h2>
+        <p class="revelar" style="--d:160ms">Conte a sua situação pelo WhatsApp. Respondemos com atenção e indicamos o melhor caminho para o primeiro atendimento.</p>
+        <a class="btn btn-cta js-whats revelar" style="--d:240ms" href="https://wa.me/?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+      <ul class="contato-lista revelar" style="--d:200ms">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Endereço</strong><span class="ph">[Rua, número, sala, bairro, cidade/UF]</span></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Horário</strong>Segunda a sexta, <span class="ph">9h às 18h</span></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><span><strong>E-mail</strong><span class="ph">[contato@seudominio.com.br]</span></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <div>
+      <strong>Rafael Moura Advocacia</strong>
+      <p>Dr. Rafael Moura · OAB/<span class="ph">UF 000.000</span></p>
+      <p>CNPJ <span class="ph">00.000.000/0001-00</span></p>
+    </div>
+    <nav class="rodape-links" aria-label="Links do rodapé">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="rodape-base">
+      <span>© <span id="ano">2026</span> Rafael Moura Advocacia. Conteúdo informativo, conforme o Código de Ética da OAB. Cada caso é analisado individualmente, sem garantia de resultado.</span>
+      <p class="assinatura"><a href="https://bonidigital.com.br" target="_blank" rel="noopener noreferrer">Site por Boni Digital Studio</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="flutuante js-whats" id="flutuante" href="https://wa.me/?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20escrit%C3%B3rio." target="_blank" rel="noopener noreferrer" aria-label="Falar com o escritório pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg>
+</a>
+
+<script>
+// Número do WhatsApp: só dígitos, com 55 + DDD (ex.: 5562999998888). Vazio = o WhatsApp abre para escolher o contato.
+var WHATSAPP = '';
+if (WHATSAPP) {
+  document.querySelectorAll('.js-whats').forEach(function (a) {
+    a.href = a.href.replace('https://wa.me/?', 'https://wa.me/' + WHATSAPP + '?');
+  });
+}
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+// Blocos aparecem ao rolar
+var alvos = document.querySelectorAll('.revelar');
+if ('IntersectionObserver' in window) {
+  var obs = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  alvos.forEach(function (el) { obs.observe(el); });
+} else {
+  alvos.forEach(function (el) { el.classList.add('visivel'); });
+}
+
+// Sombra no topo e botão flutuante depois do início
+var topo = document.getElementById('topo');
+var flutuante = document.getElementById('flutuante');
+var hero = document.getElementById('inicio');
+function aoRolar() {
+  topo.classList.toggle('rolou', window.scrollY > 8);
+  flutuante.classList.toggle('mostrar', window.scrollY > hero.offsetHeight * 0.6);
+}
+window.addEventListener('scroll', aoRolar, { passive: true });
+aoRolar();
+</script>
+</body>
+</html>
